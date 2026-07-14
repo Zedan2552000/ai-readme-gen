@@ -1,0 +1,15 @@
+{
+  "name": "ai-readme-gen",
+  "version": "1.0.0",
+  "description": "A CLI tool that uses Google Gemini AI to instantly generate stunning, comprehensive README files for your projects.",
+  "main": "index.js",
+  "bin": {
+    "ai-readme": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["readme", "generator", "ai", "gemini", "cli", "documentation"],
+  "author": "Zedan2552000",
+  "license": "MIT"
+}
